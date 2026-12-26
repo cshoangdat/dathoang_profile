@@ -280,7 +280,7 @@ footer{color:var(--muted);font-size:13px;padding:40px 0;text-align:center}
     <div class="stat"><b data-count="3" data-suffix="+">0</b><span>Years in embedded</span></div>
     <div class="stat"><b data-count="25" data-suffix="+">0</b><span>Client projects</span></div>
     <div class="stat"><b data-count="2500" data-suffix="+">0</b><span>Hours delivered</span></div>
-    <div class="stat"><b data-count="24">0</b><span>Portfolio projects</span></div>
+    <div class="stat"><b data-count="18">0</b><span>Portfolio projects</span></div>
     <div class="stat"><b data-count="5.0" data-dec="1">0</b><span>Average rating</span></div>
   </div>
 
@@ -419,21 +419,8 @@ const PROJECTS=[
   d:["A consumer device that runs a home air conditioner on its own, from the readings of its built-in sensors. I worked in the firmware team: I wrote the ESP-IDF drivers for the parts on the board (I2C, SPI, UART and RMT peripherals) and prepared the pre-production firmware. It runs on FreeRTOS, connects over Wi-Fi and BLE, and talks to AWS IoT over MQTT and HTTP. The product was sold to end users."]},
  {t:"LoRa Air Quality Network: ESP32-C3 Nodes, Gateway, AWS IoT, OTA",r:"Embedded developer: node and gateway firmware, cloud link, OTA",cat:["ESP32","IoT","PCB"],tags:["ESP32-C3","LoRa","AWS IoT Core","OTA","Nextion HMI","Android"],img:I("04",[0,1,2,3,4,5]),
   d:["Sensor nodes measure air quality (SGP30 for VOC and eCO2, SHT40 and BME280 for temperature, humidity and pressure) and send the readings over LoRa to a gateway. Nodes and gateway both run on ESP32-C3. The gateway shows live data on a Nextion HMI display, pushes it to AWS IoT Core and updates its firmware over the air. An Android app lets the user view and manage the data."]},
- {t:"Water quality monitor",r:"Embedded Firmware Engineer",cat:["STM32","IoT","Low power"],tags:["STM32F1","HTU21","SIM70xx","Battery"],img:I("05",[0]),
-  d:["Battery-powered node on STM32F1 with HTU21 sensors and a SIM70xx cellular modem. It measures water quality at set intervals and reports to a server.","Most of the work went into sleep and wake-up timing to stretch battery life."]},
  {t:"Battery LTE Damp and Mould Monitor: STM32L0/L4, 6-12 Month Battery",r:"Embedded firmware engineer: sensor drivers, LTE modem, power management",cat:["STM32","IoT","Low power"],tags:["STM32L0/L4","SIMCom A76xx","SCD40","MC3630","BME688"],img:I("07",[0]),
   d:["A battery-powered monitor for damp and mould in buildings. It reads CO2 (SCD40), temperature, humidity and gas (BME688) and an MC3630 accelerometer, and sends the data over a SIMCom A76xx LTE modem on a schedule the manufacturer sets. I wrote the firmware on STM32L0 and STM32L4. Most of the work went into wake and sleep timing for the MCU, the sensors and the modem, so one battery lasts 6 to 12 months."]},
- {t:"Heart rate monitor",r:"Embedded Developer",cat:["nRF52","Wearable"],tags:["nRF52832","BLE","MAX30102","Si7021","OLED"],img:I("06",[0,1,2]),
-  d:["nRF52832 board reading a MAX30102 and a Si7021, with an OLED display.","Readings stream over BLE to a local web page."]},
- {t:"Smart device control system",r:"Embedded Developer",cat:["ESP32","IoT","AI"],tags:["ESP32","AWS IoT Core","MQTT","IR","Android"],img:I("08",[0,2,3]),
-  d:["ESP32 controller that drives fans and air conditioners over IR, based on AHT21 and ENS160 readings and a camera that counts people in the room.","Cloud side on AWS (Cognito, IoT Core over MQTT) with Android and desktop apps."]},
- {t:"In-car LED display system",r:"R&D Specialist",cat:["ESP32","App"],tags:["ESP32","BLE","Flutter","Android","iOS"],img:I("09",[0]),video:"https://www.youtube.com/watch?v=NZ0hXSRTSOM",
-  d:["Team project: a Flutter app on Android and iOS sends images and text over BLE to an LED panel in the car."]},
- {t:"GPS tracker with SOS and geofence",r:"Embedded Developer",cat:["ESP32","IoT","PCB"],tags:["ESP32","SIM800L","NEO-M8N","Firebase","OLED"],img:I("10",[2,0,6,1,3,4,8]),
-  d:["ESP32 with a SIM800L and a NEO-M8N GPS. It sends location to Firebase over 2G and shows it on an OLED."],
-  li:["Real-time location tracking","SOS button that sends an alert","Phone alert when the device leaves a geofence (home, office, school)"]},
- {t:"Smart parking system",r:"Embedded Firmware Developer",cat:["Linux","AI","IoT"],tags:["Raspberry Pi 4","OpenCV","Python","Firebase","ESP32"],img:I("11",[0,2]),
-  d:["Raspberry Pi 4B with OpenCV reads licence plates. A local Python server checks them against cars registered in a mobile app.","Results go to Firebase, and an ESP32 opens the gate. The ESP32 also reports free slots, temperature, humidity and smoke."]},
  {t:"ESP32 Bridge for a Delta HMI Panel on AGVs: Modbus RTU to WebSocket",r:"Embedded developer: production firmware",cat:["ESP32","Industrial"],tags:["ESP32","Modbus RTU","WebSocket","HTTPS"],img:I("12",[0]),
   d:["Operators on a factory floor pick AGV positions on a Delta HMI touch panel. An ESP32 reads the panel over Modbus RTU and forwards each command to the factory's local server over a WebSocket connection. The firmware runs in production on the AGVs."]}
 ];
