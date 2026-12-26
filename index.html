@@ -280,7 +280,7 @@ footer{color:var(--muted);font-size:13px;padding:40px 0;text-align:center}
     <div class="stat"><b data-count="3" data-suffix="+">0</b><span>Years in embedded</span></div>
     <div class="stat"><b data-count="25" data-suffix="+">0</b><span>Client projects</span></div>
     <div class="stat"><b data-count="2500" data-suffix="+">0</b><span>Hours delivered</span></div>
-    <div class="stat"><b data-count="18">0</b><span>Portfolio projects</span></div>
+    <div class="stat"><b data-count="16">0</b><span>Portfolio projects</span></div>
     <div class="stat"><b data-count="5.0" data-dec="1">0</b><span>Average rating</span></div>
   </div>
 
@@ -417,10 +417,6 @@ const PROJECTS=[
   d:["Seven small boards I designed in KiCad to find EMI problems on the bench before going to a test lab: a DC LISN, a low-noise amplifier, a reference board, three magnetic field probes (20, 10, 5 mm loops) and one electric field probe.", "The amplifier's RF line runs straight from input to output. In the probes the signal runs between ground planes with vias along both sides.", "A Python tool compares readings with a limit line, tested with synthetic data so far. The firmware passes its tests on a PC.", "Pre-compliance tool, not a certified measurement. Not built yet."]},
  {t:"Ambi Climate AC Controller: ESP32 Firmware, EVT to Pre-production",r:"Embedded developer: ESP-IDF drivers and pre-production firmware",cat:["ESP32","IoT"],tags:["ESP32","FreeRTOS","AWS","MQTT","Wi-Fi","BLE"],img:I("03",[0]),
   d:["A consumer device that runs a home air conditioner on its own, from the readings of its built-in sensors. I worked in the firmware team: I wrote the ESP-IDF drivers for the parts on the board (I2C, SPI, UART and RMT peripherals) and prepared the pre-production firmware. It runs on FreeRTOS, connects over Wi-Fi and BLE, and talks to AWS IoT over MQTT and HTTP. The product was sold to end users."]},
- {t:"LoRa Air Quality Network: ESP32-C3 Nodes, Gateway, AWS IoT, OTA",r:"Embedded developer: node and gateway firmware, cloud link, OTA",cat:["ESP32","IoT","PCB"],tags:["ESP32-C3","LoRa","AWS IoT Core","OTA","Nextion HMI","Android"],img:I("04",[0,1,2,3,4,5]),
-  d:["Sensor nodes measure air quality (SGP30 for VOC and eCO2, SHT40 and BME280 for temperature, humidity and pressure) and send the readings over LoRa to a gateway. Nodes and gateway both run on ESP32-C3. The gateway shows live data on a Nextion HMI display, pushes it to AWS IoT Core and updates its firmware over the air. An Android app lets the user view and manage the data."]},
- {t:"Battery LTE Damp and Mould Monitor: STM32L0/L4, 6-12 Month Battery",r:"Embedded firmware engineer: sensor drivers, LTE modem, power management",cat:["STM32","IoT","Low power"],tags:["STM32L0/L4","SIMCom A76xx","SCD40","MC3630","BME688"],img:I("07",[0]),
-  d:["A battery-powered monitor for damp and mould in buildings. It reads CO2 (SCD40), temperature, humidity and gas (BME688) and an MC3630 accelerometer, and sends the data over a SIMCom A76xx LTE modem on a schedule the manufacturer sets. I wrote the firmware on STM32L0 and STM32L4. Most of the work went into wake and sleep timing for the MCU, the sensors and the modem, so one battery lasts 6 to 12 months."]},
  {t:"ESP32 Bridge for a Delta HMI Panel on AGVs: Modbus RTU to WebSocket",r:"Embedded developer: production firmware",cat:["ESP32","Industrial"],tags:["ESP32","Modbus RTU","WebSocket","HTTPS"],img:I("12",[0]),
   d:["Operators on a factory floor pick AGV positions on a Delta HMI touch panel. An ESP32 reads the panel over Modbus RTU and forwards each command to the factory's local server over a WebSocket connection. The firmware runs in production on the AGVs."]}
 ];
