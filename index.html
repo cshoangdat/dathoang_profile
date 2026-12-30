@@ -256,7 +256,7 @@ footer{color:var(--muted);font-size:13px;padding:40px 0;text-align:center}
       <span class="eyebrow rv"><span class="dot"></span>Available for new hardware projects</span>
       <h1 class="rv">Boards and firmware<br>from <span class="grad">prototype to production</span>.</h1>
       <div class="term rv" aria-label="STM32, ESP32, nRF52, BLE, Wi-Fi, LoRa, NB-IoT, OTA, FIDO2"><b>$</b> <span id="type"></span><span class="caret"></span></div>
-      <p class="sub rv">I'm Dat Hoang, an embedded engineer in Ho Chi Minh City. I draw the schematic, lay out the PCB, write the firmware and bring up the board, so you work with one person from the first board to the production run.</p>
+      <p class="sub rv">I'm Dat Hoang, an embedded engineer in Ho Chi Minh City. I draw the schematic, lay out the PCB, write the firmware and bring up the board, so you work with one person from the first sketch to production. I build the prototype in my own lab and measure it before you pay for a production run.</p>
       <div class="cta rv">
         <a class="btn primary" href="#contact"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>Get in touch</a>
         <a class="btn ghost" href="#projects">See projects</a>
@@ -290,13 +290,14 @@ footer{color:var(--muted);font-size:13px;padding:40px 0;text-align:center}
       <div class="rv">
         <p class="lead">For 3+ years I've taken embedded products from prototype to mass production. I've finished more than ten of them, and some are now consumer devices people use every day.</p>
         <p>I design boards in KiCad and EasyEDA up to 8 layers, including HDI and impedance-controlled layouts, and check every pin against its datasheet before a board goes to fab. You get Gerber, BOM and pick-and-place files ready for JLCPCB or PCBWay, plus a STEP model for the enclosure.</p>
+        <p>Simple 2-layer boards are made in my lab on a CNC mill, so we can prove the circuit before you order from a fab. If your device runs on a battery, I record its current from sleep to radio peaks and fix what drains it. For production I design a test jig for your board, so every unit is powered, flashed and checked the same way before it ships.</p>
         <p>The firmware side covers bring-up, device drivers, bootloaders, OTA updates, and the mobile or desktop app that talks to the device. I care about the parts that decide whether a product survives the field: error handling, memory budgets and power management.</p>
         <p>I work at the toolchain level (Makefiles, CMake, linker scripts, GCC, GDB/JTAG), so a project never depends on one vendor's IDE. I'm used to working next to backend teams, including systems built on MCP (Model Context Protocol).</p>
         <p>If you're a startup with a hardware product that has to go from "works on my bench" to "works in 10,000 units", I'd like to hear about it.</p>
       </div>
       <dl class="facts rv">
         <div><dt>Based in</dt><dd>Ho Chi Minh City, Vietnam (UTC+7)</dd></div>
-        <div><dt>Focus</dt><dd>PCB design, firmware, bring-up, IoT</dd></div>
+        <div><dt>Focus</dt><dd>PCB design, prototyping, firmware, IoT</dd></div>
         <div><dt>Education</dt><dd>B.Eng. Computer Engineering, HCMUTE</dd></div>
         <div><dt>Languages</dt><dd>Vietnamese, English</dd></div>
         <div><dt>Replies</dt><dd>Within a day</dd></div>
@@ -422,6 +423,7 @@ const PROJECTS=[
 ];
 const XP=[
  ["board","PCB design","KiCad and EasyEDA, 2 to 8 layers, HDI with via-in-pad, 90 Ω USB and 50 Ω RF, length-matched pairs"],
+ ["check","Prototyping & test","Simple 2-layer boards milled in-house, 3D-printed enclosures and fixtures, battery current measurement, production test jigs, antenna matching on a VNA"],
  ["wrench","Power & manufacturing","Li-ion and solar charging, buck/boost, eFuse, µA sleep budgets. Gerber, BOM and pick-and-place for JLCPCB / PCBWay, DFM, test points"],
  ["cpu","MCU platforms","STM32 (F0/F1/F4/L0/L4), ESP32 / S3 / P4 / C3, nRF52840 / nRF52832, RP2040 / RP2350, ARM Cortex-M, RISC-V"],
  ["layers","RTOS & bare-metal","FreeRTOS task sync (queues, semaphores, event groups, notifications), bare-metal code, custom bootloaders"],
@@ -434,6 +436,7 @@ const XP=[
  ["layers","Beyond the MCU","Embedded Linux (Raspberry Pi, Orange Pi), edge AI on MCUs, VoIP, WireGuard, OTA systems"]
 ];
 const ICONS={
+ check:'<rect x="5" y="4" width="14" height="18" rx="2"/><path d="M9 2h6v4H9zM9 14l2 2 4-4"/>',
  cpu:'<rect x="6" y="6" width="12" height="12" rx="2"/><path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4"/>',
  layers:'<path d="m12 2 10 5-10 5L2 7z"/><path d="m2 17 10 5 10-5M2 12l10 5 10-5"/>',
  wifi:'<path d="M5 12.5a10 10 0 0 1 14 0M8.5 16a5 5 0 0 1 7 0M2 9a15 15 0 0 1 20 0"/><circle cx="12" cy="19.5" r="1"/>',
@@ -459,7 +462,7 @@ const CONTRACTS=[
  ["Component research for new smart glasses","May 2025"],
  ["ESP32 firmware development","Jan – Jul 2025"]
 ];
-const SKILLS1=["PCB design","KiCad","Embedded C","C++","STM32","ESP32","ESP32-S3","nRF52","FreeRTOS","Bare-metal","Bootloaders","OTA","BLE","Wi-Fi","LoRa","NB-IoT","4G","NFC","USB HID"];
+const SKILLS1=["PCB design","Prototyping","Production test jigs","KiCad","Embedded C","C++","STM32","ESP32","ESP32-S3","nRF52","FreeRTOS","Bare-metal","Bootloaders","OTA","BLE","Wi-Fi","LoRa","NB-IoT","4G","NFC","USB HID"];
 const SKILLS2=["MQTT","AWS IoT Core","Azure IoT","Firebase","FIDO2","Secure Boot","Flutter","Android","Python","Embedded Linux","EasyEDA","HDI","DFM","Modbus RTU","GDB / JTAG","CMake","R&D"];
 
 const $=s=>document.querySelector(s), esc=s=>s.replace(/&/g,'&amp;').replace(/</g,'&lt;');
